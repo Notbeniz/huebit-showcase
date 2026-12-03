@@ -2,6 +2,8 @@
 
 I built Huebit, a native Mac habit tracker in Swift and SwiftUI. It puts habits in a monthly calendar and includes a desktop widget so I can check my progress without opening the full app.
 
+You can also export the monthly habit calendar as a PDF to save or print a snapshot of your progress.
+
 ## How I’d showcase it without sharing the code
 
 1. Take two screenshots with sample data: the monthly calendar and the widget on your Mac desktop.
