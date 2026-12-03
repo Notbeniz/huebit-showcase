@@ -1,11 +1,27 @@
+<p align="center">
+  <img src="assets/huebit-logo.png" alt="Huebit app icon" width="120">
+</p>
+
 # Huebit | macOS habit tracker
 
-I built Huebit, a native Mac habit tracker in Swift and SwiftUI. It puts habits in a monthly calendar and includes a desktop widget so I can check my progress without opening the full app.
+**A little progress, every day.**
 
-You can also export the monthly habit calendar as a PDF to save or print a snapshot of your progress.
+I built Huebit in Swift and SwiftUI to track habits without leaving my Mac desktop. Each habit has its own color in the monthly grid, so it’s easy to see what I’ve done, spot gaps, and flip back to earlier months.
 
-## How I’d showcase it without sharing the code
+![Huebit dark-mode monthly calendar with color-coded habits and daily progress markers](assets/november-dark.png)
 
-1. Take two screenshots with sample data: the monthly calendar and the widget on your Mac desktop.
-2. Record a 20–30 second demo of marking a habit and seeing it update in the calendar.
-3. Add those visuals and the description to a fresh public GitHub showcase repo and your Beniz Portfolio project page. Keep the actual Huebit repo, source, and commit history private. You don’t need a server or a public download to show the app.
+## Features
+
+- **Monthly habit grid:** Add habits and mark each day you complete them. The month view shows a count of habits and marked days.
+- **Month navigation:** Browse previous or next months and jump back to the current month.
+- **Light and dark modes:** Use whichever appearance fits your desktop.
+- **Desktop widget:** See a compact seven-day grid without opening the full app.
+- **PDF export:** Export the monthly habit calendar as a PDF to save or print a snapshot of your progress. [View the sample November PDF](assets/huebit-november-2026.pdf).
+
+## More views
+
+| Light mode | A new month | Desktop widget |
+|---|---|---|
+| ![November in light mode](assets/november-light.png) | ![Early December in dark mode](assets/december-dark.png) | ![Huebit desktop widget](assets/desktop-widget.png) |
+
+All screenshots and the PDF use sample data. This showcase contains the project write-up and demo assets only, not the application source code.
